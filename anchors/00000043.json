@@ -2,19 +2,19 @@
   {
     "endpoint": "https://alice.btc.calendar.opentimestamps.org",
     "provider": "opentimestamps",
-    "reference": null,
-    "status": "pending"
+    "reference": "bitcoin:977947",
+    "status": "confirmed"
   },
   {
     "endpoint": "https://bob.btc.calendar.opentimestamps.org",
     "provider": "opentimestamps",
-    "reference": null,
-    "status": "pending"
+    "reference": "bitcoin:977959",
+    "status": "confirmed"
   },
   {
     "endpoint": "https://finney.calendar.eternitywall.com",
     "provider": "opentimestamps",
-    "reference": null,
-    "status": "pending"
+    "reference": "bitcoin:977960",
+    "status": "confirmed"
   }
 ]
