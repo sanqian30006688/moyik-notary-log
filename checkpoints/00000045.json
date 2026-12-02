@@ -1,0 +1,12 @@
+{
+  "at_micros": "1796185987088976",
+  "beacon": "bitcoin:978431:0000000000000000000074acc835ed6c679b5869255ceb559379366a9bedd39d",
+  "checkpoint_hash": "83690e5fd589c21e71706c23ce271db709fe3564b988572ab6b71c91e7931423",
+  "entry_count": 1,
+  "key_id": "k-20261118-7980d8",
+  "number": "45",
+  "prev_hash": "bc2e73f3640c88b352c75d2e1ef8a021bbc50e275d1806171516769e7adfda66",
+  "root": "4754f30e319dbc1ef24ffa0e651755d5654581b0bb8f4fae9f24eb03576b2b42",
+  "signature": "ca8cde8a3c3c1bc043afedcc6bf3a5c5231f559dcdf7ec151e95d1bdd4e2122197379745410af9edf1d38008d64955c87dcd1054dbcb6d3162ad1d670afd6b0b",
+  "total_count": "173"
+}
