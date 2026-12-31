@@ -1,12 +1,12 @@
 name: mirror
 
-# Copies Moyik's public notary log into this repository four times a day and checks it.
+# Copies Moyik's public notary log into this repository every two hours and checks it.
 # It reads public pages only and needs no secret. It uses no third-party action: the steps
 # below are plain git, Python and the GitHub CLI that the runner already has.
 
 on:
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '23 */2 * * *'
   workflow_dispatch:
 
 # contents: commit the new files. issues: open one issue when a run fails. Nothing else.
