@@ -1,6 +1,6 @@
 name: mirror
 
-# Copies Moyik's public notary log into this repository every two hours and checks it.
+# Copies Moyik's public notary log into this repository several times a day and checks it. Scheduled runs are often late, so it asks for one every two hours.
 # It reads public pages only and needs no secret. It uses no third-party action: the steps
 # below are plain git, Python and the GitHub CLI that the runner already has.
 
