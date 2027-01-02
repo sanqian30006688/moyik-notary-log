@@ -1,8 +1,8 @@
 # Moyik 公开存证日志 · Moyik public notary log
 
-这是 [Moyik](https://moyik.com) 存证记录的公开部分的一份副本，每天自动更新四次。任何人都可以把它整份拷走，自己保存一份镜像。
+这是 [Moyik](https://moyik.com) 存证记录的公开部分的一份副本，每小时自动更新一次（GitHub 忙时会晚一些或跳过几次）。任何人都可以把它整份拷走，自己保存一份镜像。
 
-This is a copy of the public part of [Moyik](https://moyik.com)'s notary records, refreshed four times a day. Anyone may copy the whole of it and keep a mirror of their own.
+This is a copy of the public part of [Moyik](https://moyik.com)'s notary records, refreshed every hour (later, or a few hours apart, when GitHub is busy). Anyone may copy the whole of it and keep a mirror of their own.
 
 ## 这里有什么 · What is here
 
