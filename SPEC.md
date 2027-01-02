@@ -6,10 +6,10 @@ This document describes the format of Moyik's notary records precisely enough fo
 
 | Situation | Result |
 |---|---|
-| An entry is changed, removed or inserted afterwards | The chain no longer adds up; a check names the entry |
+| An entry is changed, removed or inserted afterwards | A check of the whole chain no longer adds up and names the entry. A receipt for one entry shows that this entry is unchanged and sealed in its checkpoint; it does not show that no other entry was removed or inserted |
 | Someone with full control of the database rewrites history | Possible, but it no longer matches the checkpoints already signed, anchored and copied elsewhere |
 | Different people are shown different histories | There is one sequence of checkpoints for the whole platform, public and mirrored |
-| A time is forged | Upper bound: the Bitcoin block of the anchor. Lower bound: the newest Bitcoin block named inside the checkpoint |
+| A time is forged | A checkpoint's time is bounded: no later than the Bitcoin block of its anchor, no earlier than the newest Bitcoin block named inside it. An entry's own time is shown only to be no later than its checkpoint's (step 6 below) |
 | The content was false at the moment it was recorded | **Not prevented.** A record proves what was recorded and when, not that it was true |
 | Records made after the latest anchor | Protected by Moyik's signature only, until the next anchor reaches a block |
 
@@ -107,5 +107,6 @@ A JSON object: `entry` (envelope plus the parts that still exist), `checkpoint`,
 3. Recompute `checkpoint_hash`. Check the signature against a public key obtained somewhere other than the receipt.
 4. For each checkpoint in `later`: its `prev_hash` must be the hash of the one before, and its own hash must recompute.
 5. The anchored checkpoint's hash is the digest of the OpenTimestamps proof. Follow the proof to its Bitcoin attestation and compare the resulting Merkle root with the block header at that height, from any block explorer or your own node. Or fetch the two checkpoint files and run `ots verify moyik-checkpoint-<n>.txt.ots`.
+6. `entry.at_micros` must not be later than `checkpoint.at_micros`: a checkpoint is made after every entry it seals. What the steps above date is the checkpoint; an entry's own `at_micros` is shown to be no later than that, and is not otherwise proven.
 
 `mirror.py --check-only` in this repository does steps 3 and 4 for the whole public log.
